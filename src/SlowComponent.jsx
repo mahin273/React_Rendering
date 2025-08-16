@@ -7,7 +7,8 @@ const waitingForSomething = ms => {
   }
 };
 
-export default function SlowComponent() {
-  waitingForSomething(1000);
+export default function SlowComponent({time,custom}) {
+  waitingForSomething(time);
+  custom();
   return "Hello";
 }
